@@ -36,3 +36,7 @@ Restart your Jellyfin server. Both plugins must be active at the same time — F
 ### Step 5 — Serve Jellyfin over HTTPS (Optional)
 
 Using Jellyfin over HTTPS is strongly recommended for security if accessing it publicly. It is also required to enable multi-threading for demanding 3D systems like N64 and PSP.
+
+## Notes
+
+Only File Transformation 3.0.0 is currently supported.
