@@ -55,7 +55,7 @@ With your library created, this is where you create your accepted folder structu
 | **NeoGeo Pocket / Color** | `ngp`, `neogeo pocket`, `neo geo pocket`, `ngpc` |
 | **Pico-8** | `pico-8`, `pico`, `pico8` |
 
-**Examples:**
+**Example:**
 ```text
 /ROMs/
  ├── /SNES/
