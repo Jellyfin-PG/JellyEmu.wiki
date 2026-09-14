@@ -1,3 +1,5 @@
+List of Supported platforms and folder structure.
+
 | Target Platform | Accepted Folder Names |
 | :--- | :--- |
 | **Nintendo Entertainment System (NES)** | `nes`, `famicom`, `nintendo entertainment system` |
