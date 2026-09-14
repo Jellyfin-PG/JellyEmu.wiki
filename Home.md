@@ -1,1 +1,1 @@
-Welcome to the JellyEmu wiki!
+JellyEmu is a way to categorize and organize your gaming library, sharing it amongst all Jellyfin users.
