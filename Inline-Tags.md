@@ -1,5 +1,12 @@
 There's multitudes of inline tags that are supported for Jellyemu that all provide a wide range of extra support/functionality.
 
+### Region Tags
+Region tags are a way to categorize and organize your gaming content, it also displays a badge related to the region when browsing.
+
+**Examples:**
+* `Doom (EU).iso` ➔ Displays Europe Tag.
+* `Aladdin (USA).iso` ➔ Displays USA Tag.
+
 ### Metadata Tags
 Sometimes, game titles are ambiguous, or a metadata provider grabs the wrong version of a game (like an HD remake instead of the retro original). 
 
