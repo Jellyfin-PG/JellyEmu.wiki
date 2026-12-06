@@ -1,6 +1,6 @@
 # Supported Platforms
 
-JellyEmu uses [RetroKit](https://github.com/grimmdev/RetroKit) for browser-based emulation across Libretro/EmulatorJS WASM cores and standalone web runtimes.
+JellyEmu uses [RetroKit](https://github.com/Jellyfin-PG/RetroKit) for browser-based emulation across Libretro/EmulatorJS WASM cores and standalone web runtimes.
 
 ---
 
