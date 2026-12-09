@@ -1,5 +1,1 @@
-To add a bios to your system, you need to check the json containing all verified BIOS files "[system_bios.json](https://github.com/Jellyfin-PG/JellyEmu/blob/main/Resources/system_bios.json)". You must also make sure it has the same signature and is in the same format/extension. 
-
-Then all you do is navigate to your Jellyfin data folder, and add it to the "jellyemu-bios" folder, then head to jellyemu configuration page, you should see it show up.
-
-That list of bios files was curated specifically by retroarch.
+The BIOS system depends on verified bios system provided by [system_bios.json](https://github.com/Jellyfin-PG/JellyEmu/blob/main/Resources/system_bios.json), you provide your bios in the format in the list. To add or install, you navigate to your jellyfin data folder, there you should see a "jellyemu-bios" folder, that is where you drag and drop your appropriate bios files.
